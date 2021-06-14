@@ -1,3 +1,5 @@
+Inhoudsopgave
+
 ## Sprint 0
 
 In de eerste week wil Yuri graag weten hoe het zit met de privacy omgang van de verschillende spraakherkenningssoftware. Er zijn twee upcoming spraakherkenningssoftwares, Web Speech API en Mozilla Deep Speech.
@@ -303,7 +305,7 @@ nextQuestion() {
 },
 ```
 
-### Moduleren
+### Iconen van de knop
 
 Om het icoon neer te zetten van de button hebben we een functie geschreven. Het probleem met deze functie is dat de if else statement steeds langer en onoverzichtelijker werd. Het leek ons daarom verstandig om dit wat duidelijker neer te zetten.
 
