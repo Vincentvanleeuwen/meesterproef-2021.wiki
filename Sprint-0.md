@@ -4,7 +4,7 @@ In de eerste week wil Yuri graag weten hoe het zit met de privacy omgang van de 
 
 Web Speech API maakt gebruik van Google Cloud's Speech-To-Text. Het is gemaakt door Mozilla, maar omdat hun eigen STT nog in de beta zit, maken zij voor nu gebruik van Google Cloud's STT.
 
-[Privacy Research](https://www.notion.so/Privacy-Research-33e2cc99c34c4328a041630d4c927506)
+[Privacy Research](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Privacy-Research)
 
 Na dit research ben ik gelijk gaan kijken naar de Deep Speech API. Het viel mij op dat de documentatie erg ingewikkeld is. Deep Speech wordt vooral gebruikt in Python. Het leek mij daarom nodig om toch even te testen of de Deep Speech wel goed werkt.
 
