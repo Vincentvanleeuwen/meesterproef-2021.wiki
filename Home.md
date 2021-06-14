@@ -1,9 +1,19 @@
 # Inhoudsopgave
 
 - [Sprint 0](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-0)
-  - [Privacy Research](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Privacy-Research)
+  - [Privacy Research](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-0#privacy)
+  - [Deep Speech API](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-0#deep-speech-api)
+  - [Job Stories](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-0#job-stories)
 - [Sprint 1](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-1)
+  - [MoSCoW](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-1#job-stories)
   - [Microsoft Azure](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Microsoft-Azure)
+  - [Design](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-1#design)
+  - [Sound Design](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-1#sound-design)
 - [Sprint 2](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-2)
 - [Sprint 3](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3)
-
+  - [Opnieuw Proberen](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#opnieuw-proberen)
+  - [Mixins](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#mixins)
+  - [Resultaatscherm](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#resultaatscherm)
+  - [Closing Modal](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#closing-modal)
+  - [Visuele Oefening](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#andere-oefening)
+  - [Iconen Knop Moduleren](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#iconen-van-de-knop)
