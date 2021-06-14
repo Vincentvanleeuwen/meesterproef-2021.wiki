@@ -10,7 +10,7 @@ Na dit research ben ik gelijk gaan kijken naar de Deep Speech API. Het viel mij 
 
 Bij Deep Speech hoor je een model te trainen vanaf nul. In de volgende afbeelding kun je zien hoe accuraat dit is wanneer een model nog niet getraint is.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cac8bf67-8dc5-426c-a3b3-927273b2ea3f/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cac8bf67-8dc5-426c-a3b3-927273b2ea3f/Untitled.png)
+![Python Speech Recognition](https://github.com/Vincentvanleeuwen/meesterproef-2021/blob/master/docs/img/ai.png?raw="true")
 
 De eerste vier keer zeg ik "Hello, how are you?" in de microfoon. de laatste vier keer zeg ik "I am good, and you?". Je ziet dat er geen een correct is gehoord. Dit komt omdat ik met verschillende stemhoogtes deze tekst heb ingesproken.
 
