@@ -44,7 +44,7 @@ if (!Vue.recognition) {
 
 Ook heb ik in deze sprint het resultaatscherm aangepast. Roeland had hiervoor een design gemaakt.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e6c37dd2-7a4a-4c95-a2ae-a896a71f806d/Result_Screen__10.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e6c37dd2-7a4a-4c95-a2ae-a896a71f806d/Result_Screen__10.png)
+![Result Screen](https://github.com/Vincentvanleeuwen/meesterproef-2021/blob/master/docs/img/Resultscreen.png?raw="true")
 
 Deze heb ik vervolgens kunnen omzetten in een modaal. We vonden dat het positieve geluidje nog wel iets miste. We besloten daarom om een klapgeluid toe te voegen. Het klap geluid duurde een stuk langer dan het positieve geluid. Daarom moest er een stuk code geschreven die de klap eerder liet stoppen, ook niet abrupt.
 
@@ -88,7 +88,7 @@ sendToHome() {
 },
 ```
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7d5e1924-34e6-4755-bd0a-5f6d3c60115e/stoppen.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7d5e1924-34e6-4755-bd0a-5f6d3c60115e/stoppen.png)
+![Stop modal](https://github.com/Vincentvanleeuwen/meesterproef-2021/blob/master/docs/img/stoppen.png?raw="true")
 
 ### Andere Oefening
 
