@@ -5,7 +5,7 @@ Het leek mij verstandig om te laten zien hoeveel oefeningen er nog gemaakt moete
 
 Ik heb vervolgens het volgende ontwerp omgezet in code. 
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1029ff57-33ab-4836-b8eb-1574bf5f0d9e/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1029ff57-33ab-4836-b8eb-1574bf5f0d9e/Untitled.png)
+![Progression](https://github.com/Vincentvanleeuwen/meesterproef-2021/blob/master/docs/img/progress.png?raw="true")
 
 Het leek mij het beste idee om dit in een aparte pagina te zetten.
 
