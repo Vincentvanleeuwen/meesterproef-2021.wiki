@@ -10,6 +10,8 @@
   - [Design](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-1#design)
   - [Sound Design](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-1#sound-design)
 - [Sprint 2](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-2)
+  - [Eindscherm](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-2#eindscherm)
+  - [Design Review](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-2#design-review)
 - [Sprint 3](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3)
   - [Opnieuw Proberen](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#opnieuw-proberen)
   - [Mixins](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#mixins)
