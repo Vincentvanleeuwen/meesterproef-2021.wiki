@@ -4,6 +4,7 @@ Nu we in de eerste sprint de oefening hadden staan was het tijd om een eindscher
 Het leek mij verstandig om te laten zien hoeveel oefeningen er nog gemaakt moeten worden en hoeveel je er al hebt gemaakt.
 
 Ik heb vervolgens het volgende ontwerp omgezet in code. 
+
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1029ff57-33ab-4836-b8eb-1574bf5f0d9e/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1029ff57-33ab-4836-b8eb-1574bf5f0d9e/Untitled.png)
 
 Het leek mij het beste idee om dit in een aparte pagina te zetten.
