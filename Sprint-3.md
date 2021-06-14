@@ -1,5 +1,3 @@
-## Sprint 3
-
 Yuri wilt dat wanneer een kind een opdracht fout heeft, hij/zij deze opdracht 1x opnieuw mag proberen. Zodra deze ook verkeerd is wordt de opdracht naar achteren gestuurd en krijgt het kind op het einde nog één kans om het te proberen.
 
 Om dit bij te houden besloot ik om een extra stukje data toevoeg aan de oefening in de database; "false". Hiermee kunnen we bijhouden hoevaak een kind een woord verkeerd heeft uitgesproken, op basis hiervan kunnen we dan de oefening stoppen en achteraan plaatsen.
