@@ -1,4 +1,3 @@
-## Sprint 2
 
 Nu we in de eerste sprint de oefening hadden staan was het tijd om een eindscherm te tonen aan het kind als diegene de opdracht heeft voltooid.
 
