@@ -1,3 +1,5 @@
+### Opnieuw Proberen
+
 Yuri wilt dat wanneer een kind een opdracht fout heeft, hij/zij deze opdracht 1x opnieuw mag proberen. Zodra deze ook verkeerd is wordt de opdracht naar achteren gestuurd en krijgt het kind op het einde nog één kans om het te proberen.
 
 Om dit bij te houden besloot ik om een extra stukje data toevoeg aan de oefening in de database; "false". Hiermee kunnen we bijhouden hoevaak een kind een woord verkeerd heeft uitgesproken, op basis hiervan kunnen we dan de oefening stoppen en achteraan plaatsen.
@@ -7,6 +9,19 @@ setClickEvent() {
    return this.word.false > 1 || this.word.correct ? this.changeWord() : this.startSpeech()
 },
 ```
+
+We vonden de property false toch niet helemaal kloppen dus hebben er tries van gemaakt. Op basis van de tries laten we een opdracht overslaan of opnieuw proberen. 
+```jsx
+setClickEvent() {
+  if(this.targetPhrase.tries === 2 || this.targetPhrase.correct ) {
+    return this.changeWord()
+  } else {
+    return this.startSpeech()
+  }
+}
+```
+
+### Mixins 
 
 Vervolgens wilden we de code wat modulairder maken. Het leek ons daarom slim om verschillende Mixins te maken voor de recognition en speech.
 
