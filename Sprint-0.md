@@ -1,10 +1,12 @@
-## Sprint 0
+### Privacy
 
 In de eerste week wil Yuri graag weten hoe het zit met de privacy omgang van de verschillende spraakherkenningssoftware. Er zijn twee upcoming spraakherkenningssoftwares, Web Speech API en Mozilla Deep Speech.
 
 Web Speech API maakt gebruik van Google Cloud's Speech-To-Text. Het is gemaakt door Mozilla, maar omdat hun eigen STT nog in de beta zit, maken zij voor nu gebruik van Google Cloud's STT.
 
 [Privacy Research](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Privacy-Research)
+
+### Deep Speech API
 
 Na dit research ben ik gelijk gaan kijken naar de Deep Speech API. Het viel mij op dat de documentatie erg ingewikkeld is. Deep Speech wordt vooral gebruikt in Python. Het leek mij daarom nodig om toch even te testen of de Deep Speech wel goed werkt.
 
@@ -19,6 +21,8 @@ Toen ik vervolgens probeerde om een Nederlands model eraan te koppelen liep ik v
 De conclusie hiervan is dat Deep Speech nog te ingewikkeld is op dit moment. Met de Web Speech API lukt het ons gemakkelijk om een stem op te nemen en te checken of dit gelijk is aan het woord dat gevraagd wordt.
 
 Gelukkig gaat Mozilla ook goed met de data om, omdat er geen persoonlijke gegevens worden gedeelt met Google.
+
+### Job Stories
 
 Vervolgens heb ik tien job stories bedacht
 
