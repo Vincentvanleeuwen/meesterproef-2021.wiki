@@ -43,13 +43,13 @@ Zodra het onderzoek van Microsoft Azure klaar was kon ik beginnen met het bedenk
 
 Ik ben begonnen door eerst wat schetsen te maken.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9af8733a-0766-4062-ab70-d24aca593d4c/20210614_105905.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9af8733a-0766-4062-ab70-d24aca593d4c/20210614_105905.jpg)
+![Sketch 1](https://github.com/Vincentvanleeuwen/meesterproef-2021/blob/master/docs/img/sketch1.jpg?raw="true")
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1f1b4b9f-fa8a-48af-9594-030d1f260f96/20210614_105921.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1f1b4b9f-fa8a-48af-9594-030d1f260f96/20210614_105921.jpg)
+![Sketch 2](https://github.com/Vincentvanleeuwen/meesterproef-2021/blob/master/docs/img/sketch2.jpg?raw="true")
 
 Deze schetsen heb ik toen omgezet in een klein prototype via Adobe XD.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e540bc63-b0b9-41ad-9bd4-859dcd40544c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e540bc63-b0b9-41ad-9bd4-859dcd40544c/Untitled.png)
+![Designs](https://github.com/Vincentvanleeuwen/meesterproef-2021/blob/master/docs/img/adobexd.png?raw="true")
 
 ### Sound design
 
