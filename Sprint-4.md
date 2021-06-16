@@ -52,7 +52,9 @@ Nu wordt alle data dynamisch geplaatst. We geven de exercise mee, daarmee kunnen
 
 ### Reset
 
-Als laatste puntje wil ik er voor zorgen dat als iemand stopt of klaar is dat alle data wordt gereset.
+Als laatste puntje wil ik er voor zorgen dat als iemand stopt of klaar is dat alle data wordt gereset. Ik kan hiervoor door alle oefeningen heen loopen met een forEach. Vervolgens zet ik bij alle oefeningen de property "completed" op false. Vervolgens kan ik door alle phrases van een oefening heen loopen om vervolgens de property "correct" en "tries" te resetten.
+
+this.exercises wordt aan het begin van het inloggen gekoppelt door het uit mongoDB op te halen.
 
 ```jsx
      sendToHome() {
@@ -66,36 +68,32 @@ Als laatste puntje wil ik er voor zorgen dat als iemand stopt of klaar is dat al
           phrase.tries = 0
         })
       })
-      this.level = 1
-      this.progressValue = 0
-      this.counter = null
-      this.targetPhrase = null
-
-      // Close all the modals
-      this.exitModal = false
-      this.showComplete = false
 
       // Delete the red/green background
       document.body.classList.remove('correct', 'incorrect')
     },
 ```
+
+Daarnaast moet ik het level property terug zetten naar 1, de progressiebalk moet weer leeg worden en de counter en targetphrase weer op null.
+```jsx
+     sendToHome() {
+      ...
+      this.level = 1
+      this.progressValue = 0
+      this.counter = null
+      this.targetPhrase = null
+
+
+      // Delete the red/green background
+      document.body.classList.remove('correct', 'incorrect')
+    },
+```
+
+Als laatste zet ik alle modals uit.
 
 ```jsx
      sendToHome() {
-      // Get all the users exercises
-      this.exercises.forEach(exercise => {
-        // Set all exercises to incomplete
-        exercise.completed = false
-        exercise.phrases.forEach(phrase => {
-          // Reset all the phrases
-          phrase.correct = false
-          phrase.tries = 0
-        })
-      })
-      this.level = 1
-      this.progressValue = 0
-      this.counter = null
-      this.targetPhrase = null
+      ...
 
       // Close all the modals
       this.exitModal = false
@@ -105,3 +103,5 @@ Als laatste puntje wil ik er voor zorgen dat als iemand stopt of klaar is dat al
       document.body.classList.remove('correct', 'incorrect')
     },
 ```
+
+En zo kan het spel gereset worden.
