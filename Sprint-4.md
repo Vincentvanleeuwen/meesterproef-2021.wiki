@@ -48,3 +48,60 @@ In Complete.vue (de modal) filteren we de lengte van alle oefeningen die afgeron
 </template>
 ```
 Nu wordt alle data dynamisch geplaatst. We geven de exercise mee, daarmee kunnen we vervolgens de verschillende oefeningen ophalen en kijken of deze compleet of niet is.
+
+
+### Reset
+
+Als laatste puntje wil ik er voor zorgen dat als iemand stopt of klaar is dat alle data wordt gereset.
+
+```jsx
+     sendToHome() {
+      // Get all the users exercises
+      this.exercises.forEach(exercise => {
+        // Set all exercises to incomplete
+        exercise.completed = false
+        exercise.phrases.forEach(phrase => {
+          // Reset all the phrases
+          phrase.correct = false
+          phrase.tries = 0
+        })
+      })
+      this.level = 1
+      this.progressValue = 0
+      this.counter = null
+      this.targetPhrase = null
+
+      // Close all the modals
+      this.exitModal = false
+      this.showComplete = false
+
+      // Delete the red/green background
+      document.body.classList.remove('correct', 'incorrect')
+    },
+```
+
+```jsx
+     sendToHome() {
+      // Get all the users exercises
+      this.exercises.forEach(exercise => {
+        // Set all exercises to incomplete
+        exercise.completed = false
+        exercise.phrases.forEach(phrase => {
+          // Reset all the phrases
+          phrase.correct = false
+          phrase.tries = 0
+        })
+      })
+      this.level = 1
+      this.progressValue = 0
+      this.counter = null
+      this.targetPhrase = null
+
+      // Close all the modals
+      this.exitModal = false
+      this.showComplete = false
+
+      // Delete the red/green background
+      document.body.classList.remove('correct', 'incorrect')
+    },
+```
