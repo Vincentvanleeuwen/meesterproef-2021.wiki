@@ -19,3 +19,8 @@
   - [Closing Modal](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#closing-modal)
   - [Visuele Oefening](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#andere-oefening)
   - [Iconen Knop Moduleren](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-3#iconen-van-de-knop)
+- [Sprint 4](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-4)
+  - [Global Button](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-4#global-button)
+  - [Resultaatscherm](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-4#resultaat-scherm)
+  - [Reset](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-4#reset)
+
