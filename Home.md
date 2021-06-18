@@ -23,4 +23,6 @@
   - [Global Button](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-4#global-button)
   - [Resultaatscherm](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-4#resultaat-scherm)
   - [Reset](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Sprint-4#reset)
+- [Reflectie](https://github.com/Vincentvanleeuwen/meesterproef-2021/wiki/Reflectie)
+
 
